@@ -57,7 +57,6 @@
 
 ![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/45ac4da8-f236-4e23-b0ce-a77aac6ac8b0)
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
 
 ## Output:
 <img width="520" height="480" alt="238123950-e00b82b4-9aff-400f-9c57-288254dc3cd2" src="https://github.com/user-attachments/assets/a24e8efb-6ca3-4519-ba0d-988f6fca8dbf" />
